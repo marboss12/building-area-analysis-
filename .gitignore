@@ -1,0 +1,24 @@
+# Виртуальное окружение Python
+venv/
+env/
+
+# Кэш Python и временные файлы
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Результаты работы программы (генерируются автоматически)
+results/
+*.png
+result_*.png
+final_*.png
+
+# Файлы ОС и редактора
+.DS_Store
+.vscode/
+.idea/
+
+# Большие данные (если будут)
+*.pth
+*.weights
